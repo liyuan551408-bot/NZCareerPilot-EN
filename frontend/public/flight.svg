@@ -1,0 +1,16 @@
+<svg viewBox="0 0 520 390" xmlns="http://www.w3.org/2000/svg">
+  <defs><clipPath id="sky"><rect width="520" height="390" rx="32"/></clipPath></defs>
+  <g clip-path="url(#sky)">
+    <rect width="520" height="390" fill="#d8eeeb"/>
+    <circle cx="367" cy="161" r="91" fill="#fff8e7"/>
+    <path d="m0 196 52-37 43 19 47-31 71 64 33-24 37 8 36-27 68 35 84-56 49 22v221H0" fill="#a3d3cc"/>
+    <path d="M0 297 88 216l43 8 104-109 38 49 12-4 74 88 46-12 115 72v82H0" fill="#499b96"/>
+    <path d="m131 224 104-109-16 59-27 15-4 29-71 37Z" fill="#7cbdb4"/>
+    <path d="m175 178 60-63 38 49 12-4 31 37-34-17-13 9-30-36-7 23-15-3-15 16 1-16Z" fill="#f7fcfa"/>
+    <path d="M0 206q105 25 166 75l76 19 126-46 70-42 82-24v202H0" fill="#166c6b"/>
+    <path d="M0 260c105 4 176 68 282 57 94-10 133-58 238-67v140H0" fill="#10474e"/>
+    <path d="M83 390c49-40 272-49 188-61l-57-11 80 6c120 15-146 38-76 66" fill="#98d8cb"/>
+    <path d="M-5 116C50 74 152 62 138 106 121 154 18 99 141 75Q260 54 354 70" fill="none" stroke="#147b73" stroke-width="2.8" stroke-linecap="round" stroke-dasharray="4 9"/>
+    <g transform="translate(354 68) rotate(14)"><path d="M0 0 75-49 39 28 28 6Z" fill="#08766d"/><path d="M28 6 75-49 23 3Z" fill="#b1e5de"/></g>
+  </g>
+</svg>

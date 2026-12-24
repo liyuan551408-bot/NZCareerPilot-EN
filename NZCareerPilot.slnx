@@ -1,0 +1,13 @@
+<Solution>
+  <Folder Name="/backend/" />
+  <Folder Name="/backend/src/">
+    <Project Path="backend/src/NZCareerPilot.Api/NZCareerPilot.Api.csproj" />
+    <Project Path="backend/src/NZCareerPilot.Application/NZCareerPilot.Application.csproj" />
+    <Project Path="backend/src/NZCareerPilot.Domain/NZCareerPilot.Domain.csproj" />
+    <Project Path="backend/src/NZCareerPilot.Infrastructure/NZCareerPilot.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/backend/tests/">
+    <Project Path="backend/tests/NZCareerPilot.IntegrationTests/NZCareerPilot.IntegrationTests.csproj" />
+    <Project Path="backend/tests/NZCareerPilot.UnitTests/NZCareerPilot.UnitTests.csproj" />
+  </Folder>
+</Solution>

@@ -1,0 +1,12 @@
+**/bin/
+**/obj/
+.vs/
+.idea/
+TestResults/
+*.user
+.env*
+!.env.example
+appsettings.Local.json
+uploads/
+node_modules/
+dist/

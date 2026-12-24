@@ -1,0 +1,186 @@
+.matchTitle,
+.matchRow,
+.matchPill {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+}
+.matchHead {
+  margin: 1.3rem 0 1.8rem;
+}
+.matchHead p,
+.matchReport header p {
+  margin: 0.35rem 0;
+}
+.matchRow {
+  min-height: 3rem;
+  padding: 0.8rem 0;
+  border-top: 1px solid var(--line);
+  cursor: pointer;
+  background: transparent;
+  color: var(--ink);
+  overflow-wrap: anywhere;
+}
+.matchRow span {
+  flex: 1;
+  min-width: 0;
+}
+.matchRow:hover,
+.matchRow:active,
+.matchDetail summary:hover {
+  color: var(--brand);
+}
+.matchRow strong {
+  color: var(--brand);
+}
+.matchReport {
+  max-width: 68rem;
+  overflow-wrap: anywhere;
+}
+.matchScore {
+  font-size: clamp(3.2rem, 7vw, 5rem);
+  font-weight: 650;
+  line-height: 1.1;
+  letter-spacing: -0.05em;
+  color: var(--brand);
+  font-variant-numeric: tabular-nums;
+}
+.matchScore small {
+  display: inline;
+  margin-left: 0.7rem;
+  letter-spacing: 0;
+  font-size: 1.05rem;
+}
+.matchReport progress {
+  width: 100%;
+  height: 0.68rem;
+  accent-color: var(--brand);
+}
+.matchReport .reviewGrid {
+  align-items: stretch;
+}
+.matchPill {
+  background: var(--soft);
+  border-radius: 1rem;
+  padding: 0.45rem 0.75rem;
+  font-size: 0.88rem;
+  font-weight: 550;
+}
+.matchPill[data-status='Matched'] {
+  background: var(--tint);
+  color: var(--brand);
+}
+.matchPill[data-status='Not Met'] {
+  border: 1px solid currentColor;
+}
+.matchTabs {
+  align-self: start;
+  flex-wrap: wrap;
+  margin: 0.5rem 0 0;
+}
+.matchGroup {
+  margin-top: 1.35rem;
+}
+.matchGroup > small {
+  font-weight: 650;
+  margin-bottom: 0.4rem;
+}
+.matchDetail {
+  border-top: 1px solid var(--line);
+}
+.matchDetail summary {
+  cursor: pointer;
+  min-height: 2.75rem;
+  font-weight: 550;
+  padding: 0.9rem 0;
+  outline-offset: -2px;
+}
+.matchDetail summary small {
+  font-weight: 400;
+  margin-top: 0.25rem;
+}
+.matchDetail .stack {
+  padding-bottom: 1.1rem;
+}
+.matchReport blockquote {
+  padding: 0.9rem 1rem;
+  border-radius: 0.8rem;
+  background: var(--soft);
+  line-height: 1.55;
+}
+.matchReport blockquote small {
+  margin-top: 0.5rem;
+}
+.matchReport ol {
+  list-style: decimal;
+  padding-left: 1.3rem;
+}
+.matchReport li {
+  padding: 0.35rem 0;
+  line-height: 1.5;
+}
+@media (max-width: 540px) {
+  .matchTabs {
+    display: grid;
+    width: 100%;
+    grid-template-columns: 1fr 1fr;
+  }
+  .matchTabs button:last-child {
+    grid-column: span 2;
+  }
+}
+@media (prefers-contrast: more) {
+  .matchPill,
+  .matchReport blockquote {
+    border: 1px solid currentColor;
+  }
+}
+.matchReport progress[value] {
+  appearance: none;
+  background: var(--soft);
+  border: 0;
+  border-radius: 1rem;
+  overflow: hidden;
+  height: 0.5rem;
+}
+.matchReport progress::-webkit-progress-bar {
+  background: var(--soft);
+}
+.matchReport progress::-webkit-progress-value {
+  background: var(--brand);
+  border-radius: 1rem;
+}
+.matchReport progress::-moz-progress-bar {
+  background: var(--brand);
+  border-radius: 1rem;
+}
+.matchReport header small {
+  margin-top: 0.45rem;
+}
+.matchReport .matchGroup > small {
+  color: var(--ink);
+  font-size: 0.96rem;
+}
+.matchReport .matchFlag {
+  border-inline-start: 3px solid var(--brand);
+  padding-left: 1rem;
+}
+.matchReport .matchFlag p {
+  margin-top: 0.5rem;
+}
+.matchReport .matchPill {
+  min-height: 2.75rem;
+  border: 1px solid transparent;
+  cursor: pointer;
+}
+.matchReport .matchPill:hover {
+  border-color: var(--brand);
+}
+.matchDetail {
+  scroll-margin-top: 10rem;
+}
+@media (min-width: 961px) {
+  .matchDetail {
+    scroll-margin-top: 2rem;
+  }
+}
